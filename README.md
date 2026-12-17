@@ -21,7 +21,7 @@ Olá! Sou estudante de **Sistemas de Informação no IFMA** e tenho grande inter
 
 Gosto de criar interfaces, explorar novas tecnologias e transformar ideias em experiências digitais.
 
-Atualmente, estou aprimorando minhas habilidades em desenvolvimento web e construindo projetos para evoluir como desenvolvedora. 🚀
+Atualmente, estou aprimorando minhas habilidades em desenvolvimento web e construindo projetos para evoluir como desenvolvedora.
 
 ---
 
