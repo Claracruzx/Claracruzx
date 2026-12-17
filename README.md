@@ -5,8 +5,6 @@
 
 <div align="center">
 
-# Hello, World! I'm Clara!
-
 ### Front-end Developer in progress
 
 <p>
