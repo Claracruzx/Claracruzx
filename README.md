@@ -1,5 +1,9 @@
 
 <div align="center">
+  <img src="./banner.png" width="100%" alt="Banner da Clara">
+</div>
+
+<div align="center">
 
 # Hello, World! I'm Clara!
 
